@@ -4,6 +4,10 @@ A full-stack salon booking app. Visitors browse services, pick an open time slot
 
 Built with React (Vite) on the front end and an Express API backed by SQLite (via `sql.js`). No external database or XAMPP needed.
 
+**Live demo:** https://manishyadav2812.github.io/salon-appointment-system/
+
+The live demo is the static front end only (GitHub Pages), so services and booking need the API running locally. See Getting started below.
+
 ![Home page](docs/screenshots/01-home.png)
 
 ## Features
@@ -164,6 +168,8 @@ Errors return `{ "error": "message" }` with status 400 (validation), 401 (admin 
 ```bash
 npm run build
 ```
+
+To build for GitHub Pages (served from a sub-path), run `npm --prefix client run build:pages` and publish `client/dist` to the `gh-pages` branch.
 The static client is output to `client/dist`. Serve it with any static host and run the API with `npm --prefix server start`.
 
 ## Troubleshooting
