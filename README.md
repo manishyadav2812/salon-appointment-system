@@ -16,7 +16,6 @@ Built with React (Vite) on the front end and an Express API backed by SQLite (vi
 
 ## Screenshots
 
-### Desktop
 | Services | Booking |
 | --- | --- |
 | ![Services](docs/screenshots/02-services.png) | ![Booking form](docs/screenshots/03-booking.png) |
@@ -26,15 +25,6 @@ Built with React (Vite) on the front end and an Express API backed by SQLite (vi
 | ![Gallery](docs/screenshots/04-gallery.png) | ![Admin login](docs/screenshots/05-admin-login.png) |
 
 ![Appointments (admin only)](docs/screenshots/06-appointments.png)
-
-### Mobile
-<table>
-  <tr>
-    <td><img src="docs/screenshots/07-mobile-home.png" alt="Mobile home" width="260"></td>
-    <td><img src="docs/screenshots/08-mobile-menu.png" alt="Mobile menu" width="260"></td>
-    <td><img src="docs/screenshots/09-mobile-appointments.png" alt="Mobile appointments" width="260"></td>
-  </tr>
-</table>
 
 The screenshots use made-up demo customers.
 
