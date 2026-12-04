@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "build:pages": "vite build --base=/salon-appointment-system/"
+    "build:pages": "vite build --mode demo --base=/salon-appointment-system/"
   },
   "dependencies": {
     "react": "^18.3.1",

@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
-import { request, getToken, setToken } from './api';
+import { request, getToken, setToken, DEMO } from './api';
 import { money, prettyDate, prettyTime, todayString } from './utils/format';
 import { Icon, LogoMark, ServiceIcon } from './components/Icons';
 import { HeroArt, HeroBadge } from './components/HeroArt';
 import Gallery from './components/Gallery';
 import AdminLogin from './components/AdminLogin';
+import DemoNote, { DemoBar } from './components/DemoNote';
 
 const STATUSES = ['Booked', 'Confirmed', 'Completed', 'Cancelled'];
 const OPEN_MIN = 9 * 60;
@@ -216,6 +217,8 @@ export default function App() {
           <button type='button' aria-label='Dismiss message' onClick={() => setMessage(null)}><Icon name='close' size={16} /></button>
         </div>
       )}
+
+      {DEMO && <DemoBar />}
 
       <header className='header'>
         <a className='brand' href='#top'>
@@ -463,6 +466,8 @@ export default function App() {
         )}
       </main>
       )}
+
+      {DEMO && <DemoNote />}
 
       <footer className='footer'>
         <div className='footer-inner'>

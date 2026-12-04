@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Icon } from './Icons';
+import { DEMO } from '../api';
+import { DEMO_USERNAME, DEMO_PASSWORD } from '../demoApi';
 
 export default function AdminLogin({ admin, onLogin }) {
   const [username, setUsername] = useState('');
@@ -38,6 +40,7 @@ export default function AdminLogin({ admin, onLogin }) {
         <span className='login-badge'><Icon name='lock' size={26} /></span>
         <h1>Admin sign in</h1>
         <p>Only the salon admin can view and manage appointments.</p>
+        {DEMO && <p className='demo-hint'>Demo login: <b>{DEMO_USERNAME}</b> / <b>{DEMO_PASSWORD}</b></p>}
         <form className='login-form' onSubmit={submit}>
           <div className='field'>
             <label htmlFor='admin_username'>Username</label>

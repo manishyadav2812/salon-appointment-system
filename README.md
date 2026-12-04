@@ -6,7 +6,7 @@ Built with React (Vite) on the front end and an Express API backed by SQLite (vi
 
 **Live demo:** https://manishyadav2812.github.io/salon-appointment-system/
 
-The live demo is the static front end only (GitHub Pages), so services and booking need the API running locally. See Getting started below.
+The live demo runs on built-in sample data in your browser, so no server is needed. Bookings made there are not saved and reset on reload. Try the admin view with `demo` / `demo123`. To run the full app with the real API and database, clone the repo and follow Getting started below.
 
 ![Home page](docs/screenshots/01-home.png)
 
@@ -51,8 +51,10 @@ salon-appointment-system/
 │       ├── App.jsx              pages, routing and booking logic
 │       ├── App.css              styles
 │       ├── api.js               fetch wrapper, attaches the admin token
+│       ├── demoApi.js           in-browser sample-data API for the Pages demo
 │       ├── components/
 │       │   ├── AdminLogin.jsx   admin sign in page
+│       │   ├── DemoNote.jsx     demo banner and clone instructions
 │       │   ├── Gallery.jsx      photo gallery page
 │       │   ├── HeroArt.jsx      hero illustration and badge
 │       │   └── Icons.jsx        SVG icons and logo
@@ -169,7 +171,7 @@ Errors return `{ "error": "message" }` with status 400 (validation), 401 (admin 
 npm run build
 ```
 
-To build for GitHub Pages (served from a sub-path), run `npm --prefix client run build:pages` and publish `client/dist` to the `gh-pages` branch.
+To build the GitHub Pages demo (sample data, no API, served from a sub-path), run `npm --prefix client run build:pages` and publish `client/dist` to the `gh-pages` branch. It uses the Vite `demo` mode (`client/.env.demo`) and the in-browser mock API in `client/src/demoApi.js`.
 The static client is output to `client/dist`. Serve it with any static host and run the API with `npm --prefix server start`.
 
 ## Troubleshooting
