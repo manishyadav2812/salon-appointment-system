@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Local database (created automatically on first run)
+server/data/*.sqlite
+
+.DS_Store
+*.log
